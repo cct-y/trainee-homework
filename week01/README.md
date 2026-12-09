@@ -4,7 +4,7 @@
 
 ## 要交什么
 
-一个 shell 脚本：统计某个文件夹里有多少个 `.txt` 文件。
+一个 shell 脚本：统计某个文件夹里有多少个 `.txt` 文件。<img width="1110" height="650" alt="屏幕截图 2026-12-09 204622" src="https://github.com/user-attachments/assets/fb2cb07e-934c-4fed-8521-9e6cbb7fc801" />
 
 - 脚本文件放在这里，比如 `count_txt.sh`
 - 在下面写清楚怎么运行、运行结果是什么
