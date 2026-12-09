@@ -9,6 +9,9 @@
 - 脚本文件放在这里，比如 `count_txt.sh`
 - 在下面写清楚怎么运行、运行结果是什么
 
-## 我的说明
 
-（在这里写你做了什么、怎么运行、遇到了什么问题）
+## 我的说明
+1.写了count_txt.sh,统计当前目录下有多少.txt文件：用for循环遍历*.txt，每匹配到一个就把count计数器＋1。最后得到总数。
+2.手动建立几个测试文件。在脚本所在目录打开powershell，加执行权限：chmod+x count_txt.sh ,运行./count_txt.sh。
+3.遇到问题：开始忘了加执行权限，直接 ./count_txt.sh 提示 Permission denied。如果目录里一个 txt 文件都没有，for 循环还是会进一次，
+   算出来是 1。
